@@ -1,5 +1,5 @@
 {
-  "name": "things-mcp",
+  "name": "@iflow-mcp/jimfilippou_things-mcp",
   "version": "0.1.0",
   "description": "A Model Context Protocol (MCP) server that provides seamless integration with the Things productivity app.",
   "main": "dist/index.js",

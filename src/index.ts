@@ -21,6 +21,7 @@ async function openThingsURL(url: string): Promise<void> {
   }
 }
 
+// @ts-ignore - Type instantiation is excessively deep
 server.tool(
   "add-todo",
   {
